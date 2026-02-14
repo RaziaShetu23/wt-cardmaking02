@@ -1,0 +1,28 @@
+.phone {
+
+
+border:2px solid blue ;
+height: 570px;
+width: 488px;
+margin: 40px;
+padding: 30px;
+background-color: antiquewhite;
+
+}
+
+.phone img {
+
+border: 4px solid green;
+margin: 30px;
+padding: 30px;
+
+}
+
+
+.phone button {
+
+    height: 60px;
+    width: 70px;
+    background-color: brown;
+
+}
